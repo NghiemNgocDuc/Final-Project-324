@@ -1,0 +1,14 @@
+# Restricted MIMIC-III source tables and derived datasets
+*.csv
+*.csv.gz
+clean_data/
+
+# Serialized models trained from restricted data
+*.joblib
+
+# Local Python and notebook files
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+Thumbs.db
